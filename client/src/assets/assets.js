@@ -18,8 +18,8 @@ export const assets = {
 
 export const dummyTrailers = [
     {
-        image: "https://img.youtube.com/vi/WpW36ldAqnM/maxresdefault.jpg",
-        videoUrl: 'https://www.youtube.com/watch?v=WpW36ldAqnM'
+        image: "https://i.pinimg.com/736x/4b/db/da/4bdbda57f9c9c5090eee16af1409ce40.jpg",
+        videoUrl: 'https://youtu.be/Wb8Tq_HD4E8?si=TMgiS8oUz75dheSf'
     },
     {
         image: "https://img.youtube.com/vi/-sAOWhvheK8/maxresdefault.jpg",

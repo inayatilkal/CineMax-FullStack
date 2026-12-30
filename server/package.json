@@ -21,7 +21,7 @@
     "dotenv": "^16.5.0",
     "express": "^5.1.0",
     "google-search-results-nodejs": "^2.1.0",
-    "inngest": "^3.38.0",
+    "inngest": "^3.54.2",
     "mongoose": "^8.15.1",
     "nodemailer": "^7.0.3",
     "stripe": "^18.2.1",
